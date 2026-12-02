@@ -25,3 +25,4 @@ speletaja_skaitlis = 10
 nejaušais_skaitlis = 8
 starpiba = abs(speletaja_skaitlis - nejaušais_skaitlis)
 print(starpiba)
+
